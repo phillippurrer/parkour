@@ -81,8 +81,49 @@ jederzeit beenden oder gar nicht verwenden. Bitte beachten: Wer in der Nähe ebe
 kann den Spielernamen sehen – deshalb am besten einen Spitznamen verwenden.</p>
 
 <!-- BESTENLISTE -->
-<!-- Platzhalter: Abschnitt „Bestenliste“ (Daten, Zweck, Rechtsgrundlage/Einwilligung der Eltern, Cloudflare als
-     Auftragsverarbeiter, Speicherdauer, Loeschen) liefert ein anderer Agent; Muster: Christbaum-Kaiser-Datenschutzseite. -->
+<!-- Abschnitt „Bestenliste“ fuer ~/Claude/parkour-site/datenschutz.html (ersetzt den Platzhalter-Kommentar
+     „Platzhalter: Abschnitt „Bestenliste““ innerhalb von <section> „Für Eltern“). Nutzt nur die Stile der Seite
+     (h3, p, table, td/th, .klein). Verantwortlicher und E-Mail stehen schon oben auf der Seite. Stand 21.12.2026. -->
+<h3>Online-Bestenliste (freiwillig)</h3>
+<p>Wer möchte, kann seine Zeiten mit anderen vergleichen: je Strecke nach Bestzeit, gesamt nach Sternen und in einer
+eigenen <b>Familienliste</b>. Die Bestenliste ist <b>standardmäßig aus</b>. Einschalten lässt sie sich nur nach einer kleinen
+Rechenaufgabe für Erwachsene, und zwar für jedes Profil auf dem Gerät einzeln (Geschwister sind getrennte Spieler).
+Es gibt kein Konto, keine E-Mail-Adresse, kein Passwort und kein Foto.</p>
+<table>
+<tr><th>Daten</th><th>Wozu</th></tr>
+<tr><td>Anzeigename: ein Fantasiename aus festen, freundlichen Wortlisten (z.&nbsp;B. „Flinke Gams“, gespeichert als zwei Nummern)
+oder ein selbst getippter Spitzname (höchstens 14 Zeichen, nur Buchstaben, automatisch auf Schimpfwörter geprüft)</td><td>Anzeige in der Liste</td></tr>
+<tr><td>Bild-Nummer (eines von 12 gezeichneten Symbolen, kein Foto)</td><td>Anzeige in der Liste</td></tr>
+<tr><td>Ergebnisse nach einem geschafften Lauf im Einzelspiel: Strecke, Zeit, Münzen, erfüllte Sterne, „Gemütlich“-Modus ja/nein,
+Zeitpunkt, Versionsnummer der App</td><td>Ranglisten je Strecke, gesamt und in der Familie</td></tr>
+<tr><td>Zufälliger Geräte-Schlüssel und Spieler-Code (für ein anderes Gerät) – auf dem Server nur als Hash; dazu eine zufällige Spieler-ID</td>
+<td>Wiedererkennen ohne Konto; Weiterspielen auf einem neuen Gerät</td></tr>
+<tr><td>Ein kurzlebiges „Runden-Ticket“ beim Start eines Laufs</td><td>Schutz vor erfundenen Ergebnissen (wird nach 2 Tagen gelöscht)</td></tr>
+<tr><td>Familien-Code (Bild + 4 Ziffern), wenn Sie eine Familie gründen oder beitreten</td><td>gemeinsame Liste für Familie und Freunde</td></tr>
+<tr><td>Meldungen anderer Spieler zu einem selbst getippten Namen</td><td>Moderation: nach mehreren Meldungen erscheint wieder der Fantasiename, bis wir den Namen geprüft haben</td></tr>
+</table>
+<p>Nicht gespeichert werden: E-Mail, Telefonnummer, Passwort, echte Namen-Felder, Standort, Fotos, Werbe-Kennung, IP-Adressen.
+Gegen Missbrauch zählt der Server Anfragen kurzzeitig pro Spieler und pro <b>Tages-Hash</b> der IP-Adresse; diese Zähler werden
+nach 24 Stunden gelöscht. Die Protokolle des Servers sind ausgeschaltet. Mitspielen-Runden und Rekord-Geister werden nie hochgeladen.
+Ohne Internet läuft das Spiel normal weiter; Ergebnisse warten dann auf dem Gerät und werden später nachgeschickt.</p>
+
+<h3>Rechtsgrundlage der Bestenliste</h3>
+<p>Einwilligung (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO). Bei Kindern unter 14 Jahren geben die Eltern diese Einwilligung
+(§&nbsp;4 Abs.&nbsp;4 DSG) – dafür ist die Rechenaufgabe vor dem Einschalten da. Die Einwilligung lässt sich jederzeit in der App
+widerrufen: <b>Bestenliste → Ich → „Meine Daten löschen“</b> löscht Name, Ergebnisse, Familien-Mitgliedschaft, Schlüssel und
+Spieler-Code sofort auf dem Server und schaltet die Bestenliste für dieses Profil wieder aus. Wird ein Profil in der App gelöscht,
+löscht die App auch dessen Bestenlisten-Daten (ohne Internet beim nächsten Start).</p>
+
+<h3>Wer verarbeitet die Bestenlisten-Daten?</h3>
+<p><b>Cloudflare, Inc.</b> betreibt den Bestenlisten-Server (Cloudflare Workers, Datenbank D1, Standort-Hinweis Westeuropa) als
+Auftragsverarbeiter (Datenverarbeitungsvertrag in den Cloudflare-Bedingungen; USA-Übermittlung nach dem EU-US Data Privacy Framework).
+Die Verbindung ist verschlüsselt (HTTPS). Andere Empfänger gibt es nicht.</p>
+
+<h3>Wie lange?</h3>
+<p>Bis Sie „Meine Daten löschen“ wählen, automatisch nach <b>12 Monaten ohne Spiel</b>. Rate-Limit-Zähler nach 24 Stunden,
+Runden-Tickets nach 2 Tagen.</p>
+<p class="klein">Bestenliste seit Version 1.0. In App Store Connect angegeben: Name (Spitzname), Benutzer-ID und Gameplay-Inhalte –
+jeweils nicht mit Ihrer Identität verknüpft, kein Tracking, nur für die Funktion der App.</p>
 
 <h3>Glücksrad</h3>
 <p>Das Glücksrad wählt beim Mitspielen nur die nächste Strecke aus. Es gibt keinen Einsatz und keine Gewinne.</p>
